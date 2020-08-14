@@ -1,8 +1,9 @@
-# API: Log
-## Description
+## API: Log
+**Description**
+
 For query history logs
 
-## URL: /api/v1/logs
+******URL: /api/v1/logs******
 
 ## Parameter 
 ```
@@ -50,8 +51,28 @@ Body
     ]
 }
 ```
-
-xxxxxxxxxxx เว้นไว้ใส่ตาราง xxxxxxxxxxxxxxxxxxxxxxxxx
+| Name         | Type   | Description                      |
+|--------------|--------|----------------------------------|
+| numberOfLogs | int    | Total number of logs in database |
+| pageNumber   | int    | Current page number              |
+| logsPerPage  | int    | Maximum log items per page       |
+| logs         | list   | Logs information                 |
+| message      | string | Commit message                   |
+| adminId      | string | Id of the admin                  |
+| adminUser    | string | Username of the admin            |
+| object       | object | Employee details                 |
+| action       | string | Action to the user               |
+| userId       | string | Id of the user                   |
+| name         | string | First name                       |
+| surname      | string | Last name                        |
+| idCard       | string | Identification card number       |
+| postcode     | string | Postal code or Zip code          |
+| dateOfBirth  | string | Date of Birth                    |
+| position     | string | Job position                     |
+| startDate    | string | First day of work                |
+| phoneNumber  | string | Phone number                     |
+| address      | string | Current address/ Home address    |
+| timestamp    | string | Timestamp                        |
 
 # API: Add employees
 ## Description
@@ -109,9 +130,9 @@ Body
     "message": "{userId} user added"
 }
 ```
-
-xxxxxxxxxxxxxxxxxxxx ตาราง xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
+| Name         | Type   | Description                      |
+|--------------|--------|----------------------------------|
+| message      | string | Response message                 |
 
 # API: Update employees
 ## Description
@@ -153,6 +174,25 @@ Body
     "timestamp": "2020-08-01T14:31:45.964Z"
 }
 ```
+| Name         | Type   | Description                      |
+|--------------|--------|----------------------------------|
+| message      | string | Commit message                   |
+| adminId      | string | Id of the admin                  |
+| adminUser    | string | Username of the admin            |
+| object       | object | Employee details                 |
+| action       | string | Action to the user               |
+| userId       | string | Id of the user                   |
+| name         | string | First name                       |
+| surname      | string | Last name                        |
+| idCard       | string | Identification card number       |
+| postcode     | string | Postal code or Zip code          |
+| dateOfBirth  | string | Date of Birth                    |
+| position     | string | Job position                     |
+| startDate    | string | First day of work                |
+| phoneNumber  | string | Phone number                     |
+| address      | string | Current address/ Home address    |
+| timestamp    | string | Timestamp                        |
+
 ### Response
 Header
 ```
@@ -167,9 +207,9 @@ Body
     "message": "{userId} user updated"
 }
 ```
-
-xxxxxxxxxxxxxxxxxxxx ตาราง xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
+| Name         | Type   | Description                      |
+|--------------|--------|----------------------------------|
+| message      | string | Response message                 |
 
 # API: Delete employees
 ## Description
@@ -198,6 +238,8 @@ Body
     "message": "{userId} user deleted"
 }
 ```
+| Name         | Type   | Description                      |
+|--------------|--------|----------------------------------|
+| message      | string | Response message                 |
 
-xxxxxxxxxxxxxxxxxxxx ตาราง xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
