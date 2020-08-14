@@ -29,7 +29,7 @@ Body
     "pageNumber": 0,
     "logsPerPage": 5,
     "logs":[
-        "message": "Add Somkiat",
+        "message": "Add Veeraphat",
         "adminId": "123",
         "adminUser": "up1",
         "object":{
@@ -75,7 +75,7 @@ Body
 // Success (status code: 200)
 
 {
-    "message": "Add Somkiat",
+    "message": "Add Veeraphat",
     "adminId": "123",
     "adminUser": "up1",
     "object":{
@@ -133,7 +133,7 @@ Header
 Body
 ```
 {
-    "message": "Add Somkiat",
+    "message": "Add Veeraphat",
     "adminId": "123",
     "adminUser": "up1",
     "object":{
