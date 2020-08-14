@@ -1,18 +1,18 @@
 ## API: Log
-**Description**
+### Description
 
 For query history logs
 
-******URL: /api/v1/logs******
+### URL: /api/v1/logs
 
-## Parameter 
+### Parameter 
 ```
 userId (not required)
 ```
 
-## METHOD: GET
+### METHOD: GET
 
-### Response
+#### Response
 
 Header
 ```
@@ -74,15 +74,15 @@ Body
 | address      | string | Current address/ Home address    |
 | timestamp    | string | Timestamp                        |
 
-# API: Add employees
-## Description
+## API: Add employees
+### Description
 For add an employee
 
-## URL: /api/v1/user
+### URL: /api/v1/user
 
-## METHOD: POST
+### METHOD: POST
 
-### Request
+#### Request
 
 Header
 ```
@@ -116,7 +116,26 @@ Body
     "timestamp": "2020-08-01T14:31:45.964Z"
 }
 ```
-### Response
+| Name         | Type   | Description                      |
+|--------------|--------|----------------------------------|
+| message      | string | Commit message                   |
+| adminId      | string | Id of the admin                  |
+| adminUser    | string | Username of the admin            |
+| object       | object | Employee details                 |
+| action       | string | Action to the user               |
+| userId       | string | Id of the user                   |
+| name         | string | First name                       |
+| surname      | string | Last name                        |
+| idCard       | string | Identification card number       |
+| postcode     | string | Postal code or Zip code          |
+| dateOfBirth  | string | Date of Birth                    |
+| position     | string | Job position                     |
+| startDate    | string | First day of work                |
+| phoneNumber  | string | Phone number                     |
+| address      | string | Current address/ Home address    |
+| timestamp    | string | Timestamp                        |
+
+#### Response
 Header
 ```
 {
@@ -134,15 +153,15 @@ Body
 |--------------|--------|----------------------------------|
 | message      | string | Response message                 |
 
-# API: Update employees
-## Description
+## API: Update employees
+### Description
 For update an employee
 
-## URL: /api/v1/user
+### URL: /api/v1/user
 
-## METHOD: PUT
+### METHOD: PUT
 
-### Request
+#### Request
 
 Header
 ```
@@ -193,7 +212,7 @@ Body
 | address      | string | Current address/ Home address    |
 | timestamp    | string | Timestamp                        |
 
-### Response
+#### Response
 Header
 ```
 {
@@ -211,20 +230,20 @@ Body
 |--------------|--------|----------------------------------|
 | message      | string | Response message                 |
 
-# API: Delete employees
-## Description
+## API: Delete employees
+### Description
 For delete an employee
 
-## URL: /api/v1/user
+### URL: /api/v1/user
 
-## Parameter
+### Parameter
 ```
 userId
 ```
 
-## METHOD: DELETE
+### METHOD: DELETE
 
-### Response
+#### Response
 Header
 ```
 {
