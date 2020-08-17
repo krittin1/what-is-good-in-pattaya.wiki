@@ -243,6 +243,59 @@ userId
 
 ### METHOD: DELETE
 
+#### Request
+
+Header
+```
+{
+   "Content-Type": "application/json"
+}
+```
+
+Body
+```
+// Success (status code: 200)
+
+{
+    "message": "Add Veeraphat",
+    "adminId": "123",
+    "adminUser": "up1",
+    "object":{
+        "action": "Add",
+        "userId": "456",
+        "name": "Veeraphat",
+        "surname": "Amornsirikul",
+        "idCard": "4920475930456",
+        "postcode": "12430",
+        "dateOfBirth": "11/10/1997",
+        "position": "Junior Backend Developer",
+        "startDate": "01/08/2020"
+        "phoneNumber": "0953569497",
+        "address": "Bangkok"
+    }
+
+    "timestamp": "2020-08-01T14:31:45.964Z"
+}
+```
+| Name         | Type   | Description                      |
+|--------------|--------|----------------------------------|
+| message      | string | Commit message                   |
+| adminId      | string | Id of the admin                  |
+| adminUser    | string | Username of the admin            |
+| object       | object | Employee details                 |
+| action       | string | Action to the user               |
+| userId       | string | Id of the user                   |
+| name         | string | First name                       |
+| surname      | string | Last name                        |
+| idCard       | string | Identification card number       |
+| postcode     | string | Postal code or Zip code          |
+| dateOfBirth  | string | Date of Birth                    |
+| position     | string | Job position                     |
+| startDate    | string | First day of work                |
+| phoneNumber  | string | Phone number                     |
+| address      | string | Current address/ Home address    |
+| timestamp    | string | Timestamp                        |
+
 #### Response
 Header
 ```
