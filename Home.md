@@ -5,6 +5,6 @@
 4. [API Delete employees](https://github.com/krittin1/what-is-good-in-pattaya/wiki/API-Specification#api-delete-employees)
 
 # Database and Data Dictionary
-* Database Collection: changeLogs
-* Database Collection: employees
+* [Database Collection: changeLogs](https://github.com/krittin1/what-is-good-in-pattaya/wiki/Database-and-Data-Dictionary#table-name--changelog)
+* [Database Collection: employees](https://github.com/krittin1/what-is-good-in-pattaya/wiki/Database-and-Data-Dictionary#table-name--employee)
  
