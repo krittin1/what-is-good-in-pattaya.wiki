@@ -1,6 +1,6 @@
 ### Table name : changeLog
 |   Name    |  Type  | Description        | Example              |
-|-----------|--------|--------------------|----------------------|
+|-----------|--------|--------------------|:--------------------:|
 | message   | string | Commit message     | Add Veeraphat        |
 | adminId   | string | Id of the admin    | 251195               |
 | action    | string | Action to the user | Added                |
