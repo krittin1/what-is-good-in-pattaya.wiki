@@ -1,4 +1,4 @@
-## API: Log
+## API: Get The Logs
 ### Description
 
 For query history logs
@@ -74,7 +74,7 @@ Body
 | address      | string | Current address/ Home address    |
 | timestamp    | string | Timestamp                        |
 
-## API: Add employees
+## API: Add an employee
 ### Description
 For add an employee
 
@@ -153,7 +153,7 @@ Body
 |--------------|--------|----------------------------------|
 | message      | string | Response message                 |
 
-## API: Update employees
+## API: Update an employee
 ### Description
 For update an employee
 
@@ -230,9 +230,9 @@ Body
 |--------------|--------|----------------------------------|
 | message      | string | Response message                 |
 
-## API: Terminate employees
+## API: Delete an employee
 ### Description
-For terminate an employee (in other words, change an employee's status from ACTIVE to TERMINATED )
+For deleting an employee (in other words, change an employee's status from ACTIVE to DELETED )
 
 ### URL: /api/v1/user/:userId?adminId={{adminId}}&timestamp={{timestamp}}
 
